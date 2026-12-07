@@ -2,8 +2,8 @@
   "league": [
     {
       "player": "Callum",
-      "played": 21,
-      "home": 3,
+      "played": 22,
+      "home": 4,
       "draw": 1,
       "away": 8,
       "cs": 3,
@@ -11,17 +11,17 @@
     },
     {
       "player": "Darren",
-      "played": 21,
+      "played": 22,
       "home": 5,
       "draw": 1,
-      "away": 5,
+      "away": 6,
       "cs": 2,
       "bonus": 0
     },
     {
       "player": "Dean",
-      "played": 21,
-      "home": 14,
+      "played": 22,
+      "home": 15,
       "draw": 0,
       "away": 2,
       "cs": 4,
@@ -29,25 +29,25 @@
     },
     {
       "player": "Jamie",
-      "played": 21,
+      "played": 22,
       "home": 0,
       "draw": 0,
-      "away": 7,
+      "away": 8,
       "cs": 0,
       "bonus": 5
     },
     {
       "player": "Roger",
-      "played": 21,
+      "played": 22,
       "home": 0,
       "draw": 0,
-      "away": 13,
+      "away": 14,
       "cs": 1,
       "bonus": 5
     },
     {
       "player": "Scott",
-      "played": 21,
+      "played": 22,
       "home": 1,
       "draw": 3,
       "away": 7,
@@ -56,7 +56,7 @@
     },
     {
       "player": "Steve",
-      "played": 21,
+      "played": 22,
       "home": 2,
       "draw": 0,
       "away": 9,
@@ -65,17 +65,17 @@
     },
     {
       "player": "Davie",
-      "played": 21,
+      "played": 22,
       "home": 8,
       "draw": 0,
-      "away": 2,
+      "away": 3,
       "cs": 0,
       "bonus": 0
     },
     {
       "player": "Rhys",
-      "played": 21,
-      "home": 4,
+      "played": 22,
+      "home": 5,
       "draw": 0,
       "away": 5,
       "cs": 4,
@@ -83,7 +83,7 @@
     },
     {
       "player": "Stevie",
-      "played": 21,
+      "played": 22,
       "home": 7,
       "draw": 0,
       "away": 2,
@@ -2097,7 +2097,7 @@
           "had": "H",
           "score": "3-1",
           "bonus": 0,
-          "pts": 0
+          "pts": 1
         },
         {
           "player": "Darren",
@@ -2106,7 +2106,7 @@
           "had": "A",
           "score": "3-0",
           "bonus": 0,
-          "pts": 0
+          "pts": 2
         },
         {
           "player": "Davie",
@@ -2115,7 +2115,7 @@
           "had": "A",
           "score": "2-1",
           "bonus": 0,
-          "pts": 0
+          "pts": 2
         },
         {
           "player": "Dean",
@@ -2124,7 +2124,7 @@
           "had": "H",
           "score": "2-0",
           "bonus": 0,
-          "pts": 0
+          "pts": 1
         },
         {
           "player": "Jamie",
@@ -2133,7 +2133,7 @@
           "had": "A",
           "score": "1-0",
           "bonus": 0,
-          "pts": 0
+          "pts": 2
         },
         {
           "player": "Roger",
@@ -2142,7 +2142,7 @@
           "had": "A",
           "score": "3-1",
           "bonus": 0,
-          "pts": 0
+          "pts": 2
         },
         {
           "player": "Rhys",
@@ -2151,7 +2151,7 @@
           "had": "H",
           "score": "4-0",
           "bonus": 0,
-          "pts": 0
+          "pts": 1
         },
         {
           "player": "Scott",
@@ -3025,5 +3025,5 @@
       "Stevie": 0
     }
   ],
-  "updated": "2026-12-07T08:26:24.247Z"
+  "updated": "2026-12-07T08:28:00.765Z"
 }
