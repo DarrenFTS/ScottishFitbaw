@@ -2086,12 +2086,107 @@
           "pts": 2
         }
       ]
+    },
+    {
+      "week": 22,
+      "selections": [
+        {
+          "player": "Callum",
+          "selection": "Elgin H",
+          "team": "Elgin",
+          "had": "H",
+          "score": "3-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Darren",
+          "selection": "Clyde A",
+          "team": "Clyde",
+          "had": "A",
+          "score": "3-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Davie",
+          "selection": "Arbroath A",
+          "team": "Arbroath",
+          "had": "A",
+          "score": "2-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Dean",
+          "selection": "Celtic H",
+          "team": "Celtic",
+          "had": "H",
+          "score": "2-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Jamie",
+          "selection": "Inverness A",
+          "team": "Inverness",
+          "had": "A",
+          "score": "1-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Roger",
+          "selection": "Hearts A",
+          "team": "Hearts",
+          "had": "A",
+          "score": "3-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Rhys",
+          "selection": "Ross Co H",
+          "team": "Ross Co",
+          "had": "H",
+          "score": "4-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Scott",
+          "selection": "Draw",
+          "team": "Aberdeen",
+          "had": "D",
+          "score": "1-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Steve",
+          "selection": "Falkirk A",
+          "team": "Falkirk",
+          "had": "A",
+          "score": "2-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Stevie",
+          "selection": "Draw",
+          "team": "Ross Co",
+          "had": "D",
+          "score": "2-2",
+          "bonus": 0,
+          "pts": 0
+        }
+      ]
     }
   ],
   "teams": [
     {
       "team": "DRAW",
-      "total": 28,
+      "total": 30,
       "Callum": 5,
       "Darren": 4,
       "Davie": 6,
@@ -2099,9 +2194,9 @@
       "Jamie": 1,
       "Roger": 0,
       "Rhys": 1,
-      "Scott": 5,
+      "Scott": 6,
       "Steve": 1,
-      "Stevie": 5
+      "Stevie": 6
     },
     {
       "team": "St. Johnstone",
@@ -2133,13 +2228,13 @@
     },
     {
       "team": "Hearts",
-      "total": 3,
+      "total": 4,
       "Callum": 0,
       "Darren": 0,
       "Davie": 0,
       "Dean": 1,
       "Jamie": 0,
-      "Roger": 1,
+      "Roger": 2,
       "Rhys": 0,
       "Scott": 0,
       "Steve": 1,
@@ -2147,12 +2242,12 @@
     },
     {
       "team": "Inverness",
-      "total": 6,
+      "total": 7,
       "Callum": 0,
       "Darren": 0,
       "Davie": 0,
       "Dean": 1,
-      "Jamie": 1,
+      "Jamie": 2,
       "Roger": 2,
       "Rhys": 1,
       "Scott": 0,
@@ -2217,11 +2312,11 @@
     },
     {
       "team": "Celtic",
-      "total": 8,
+      "total": 9,
       "Callum": 0,
       "Darren": 1,
       "Davie": 1,
-      "Dean": 3,
+      "Dean": 4,
       "Jamie": 0,
       "Roger": 0,
       "Rhys": 0,
@@ -2301,10 +2396,10 @@
     },
     {
       "team": "Arbroath",
-      "total": 3,
+      "total": 4,
       "Callum": 0,
       "Darren": 1,
-      "Davie": 0,
+      "Davie": 1,
       "Dean": 0,
       "Jamie": 0,
       "Roger": 0,
@@ -2315,21 +2410,21 @@
     },
     {
       "team": "Ross Co",
-      "total": 16,
+      "total": 17,
       "Callum": 2,
       "Darren": 1,
       "Davie": 1,
       "Dean": 4,
       "Jamie": 0,
       "Roger": 5,
-      "Rhys": 0,
+      "Rhys": 1,
       "Scott": 0,
       "Steve": 3,
       "Stevie": 0
     },
     {
       "team": "Falkirk",
-      "total": 3,
+      "total": 4,
       "Callum": 0,
       "Darren": 0,
       "Davie": 1,
@@ -2338,7 +2433,7 @@
       "Roger": 0,
       "Rhys": 0,
       "Scott": 0,
-      "Steve": 0,
+      "Steve": 1,
       "Stevie": 0
     },
     {
@@ -2567,9 +2662,9 @@
     },
     {
       "team": "Clyde",
-      "total": 8,
+      "total": 9,
       "Callum": 1,
-      "Darren": 1,
+      "Darren": 2,
       "Davie": 0,
       "Dean": 1,
       "Jamie": 0,
@@ -2581,8 +2676,8 @@
     },
     {
       "team": "Elgin",
-      "total": 6,
-      "Callum": 1,
+      "total": 7,
+      "Callum": 2,
       "Darren": 0,
       "Davie": 1,
       "Dean": 0,
@@ -2930,5 +3025,5 @@
       "Stevie": 0
     }
   ],
-  "updated": "2026-11-28T17:01:49.263Z"
+  "updated": "2026-12-07T08:26:24.247Z"
 }
