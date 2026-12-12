@@ -2181,14 +2181,109 @@
           "pts": 0
         }
       ]
+    },
+    {
+      "week": 23,
+      "selections": [
+        {
+          "player": "Callum",
+          "selection": "Draw",
+          "team": "Annan",
+          "had": "D",
+          "score": "1-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Darren",
+          "selection": "Draw",
+          "team": "Kilmarnock",
+          "had": "D",
+          "score": "1-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Davie",
+          "selection": "Aberdeen A",
+          "team": "Aberdeen",
+          "had": "A",
+          "score": "2-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Dean",
+          "selection": "Ross Co A",
+          "team": "Ross Co",
+          "had": "A",
+          "score": "3-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Jamie",
+          "selection": "Airdrie A",
+          "team": "Airdrie",
+          "had": "A",
+          "score": "2-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Roger",
+          "selection": "Hamilton A",
+          "team": "Hamilton",
+          "had": "A",
+          "score": "2-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Rhys",
+          "selection": "Montrose H",
+          "team": "Montrose",
+          "had": "H",
+          "score": "2-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Scott",
+          "selection": "Livingston A",
+          "team": "Livingston",
+          "had": "A",
+          "score": "1-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Steve",
+          "selection": "Partick Th A",
+          "team": "Partick Th",
+          "had": "A",
+          "score": "2-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Stevie",
+          "selection": "Draw",
+          "team": "Cove",
+          "had": "D",
+          "score": "1-1",
+          "bonus": 0,
+          "pts": 0
+        }
+      ]
     }
   ],
   "teams": [
     {
       "team": "DRAW",
-      "total": 30,
-      "Callum": 5,
-      "Darren": 4,
+      "total": 33,
+      "Callum": 6,
+      "Darren": 5,
       "Davie": 6,
       "Dean": 0,
       "Jamie": 1,
@@ -2196,7 +2291,7 @@
       "Rhys": 1,
       "Scott": 6,
       "Steve": 1,
-      "Stevie": 6
+      "Stevie": 7
     },
     {
       "team": "St. Johnstone",
@@ -2284,7 +2379,7 @@
     },
     {
       "team": "Partick Th",
-      "total": 7,
+      "total": 8,
       "Callum": 0,
       "Darren": 3,
       "Davie": 2,
@@ -2293,7 +2388,7 @@
       "Roger": 1,
       "Rhys": 0,
       "Scott": 0,
-      "Steve": 0,
+      "Steve": 1,
       "Stevie": 0
     },
     {
@@ -2410,11 +2505,11 @@
     },
     {
       "team": "Ross Co",
-      "total": 17,
+      "total": 18,
       "Callum": 2,
       "Darren": 1,
       "Davie": 1,
-      "Dean": 4,
+      "Dean": 5,
       "Jamie": 0,
       "Roger": 5,
       "Rhys": 1,
@@ -2438,13 +2533,13 @@
     },
     {
       "team": "Hamilton",
-      "total": 6,
+      "total": 7,
       "Callum": 1,
       "Darren": 0,
       "Davie": 0,
       "Dean": 1,
       "Jamie": 1,
-      "Roger": 1,
+      "Roger": 2,
       "Rhys": 0,
       "Scott": 0,
       "Steve": 2,
@@ -2452,10 +2547,10 @@
     },
     {
       "team": "Aberdeen",
-      "total": 3,
+      "total": 4,
       "Callum": 0,
       "Darren": 1,
-      "Davie": 0,
+      "Davie": 1,
       "Dean": 0,
       "Jamie": 0,
       "Roger": 0,
@@ -2536,7 +2631,7 @@
     },
     {
       "team": "Livingston",
-      "total": 8,
+      "total": 9,
       "Callum": 0,
       "Darren": 0,
       "Davie": 0,
@@ -2544,7 +2639,7 @@
       "Jamie": 0,
       "Roger": 2,
       "Rhys": 1,
-      "Scott": 0,
+      "Scott": 1,
       "Steve": 2,
       "Stevie": 1
     },
@@ -2634,12 +2729,12 @@
     },
     {
       "team": "Airdrie",
-      "total": 2,
+      "total": 3,
       "Callum": 0,
       "Darren": 0,
       "Davie": 1,
       "Dean": 0,
-      "Jamie": 0,
+      "Jamie": 1,
       "Roger": 0,
       "Rhys": 0,
       "Scott": 1,
@@ -2718,14 +2813,14 @@
     },
     {
       "team": "Montrose",
-      "total": 7,
+      "total": 8,
       "Callum": 0,
       "Darren": 0,
       "Davie": 0,
       "Dean": 0,
       "Jamie": 2,
       "Roger": 0,
-      "Rhys": 5,
+      "Rhys": 6,
       "Scott": 0,
       "Steve": 0,
       "Stevie": 0
@@ -3025,5 +3120,5 @@
       "Stevie": 0
     }
   ],
-  "updated": "2026-12-07T08:28:00.765Z"
+  "updated": "2026-12-12T16:55:14.655Z"
 }
