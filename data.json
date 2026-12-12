@@ -2,7 +2,7 @@
   "league": [
     {
       "player": "Callum",
-      "played": 22,
+      "played": 23,
       "home": 4,
       "draw": 1,
       "away": 8,
@@ -11,7 +11,7 @@
     },
     {
       "player": "Darren",
-      "played": 22,
+      "played": 23,
       "home": 5,
       "draw": 1,
       "away": 6,
@@ -20,25 +20,25 @@
     },
     {
       "player": "Dean",
-      "played": 22,
+      "played": 23,
       "home": 15,
       "draw": 0,
-      "away": 2,
+      "away": 3,
       "cs": 4,
       "bonus": 5
     },
     {
       "player": "Jamie",
-      "played": 22,
+      "played": 23,
       "home": 0,
       "draw": 0,
-      "away": 8,
+      "away": 9,
       "cs": 0,
       "bonus": 5
     },
     {
       "player": "Roger",
-      "played": 22,
+      "played": 23,
       "home": 0,
       "draw": 0,
       "away": 14,
@@ -47,7 +47,7 @@
     },
     {
       "player": "Scott",
-      "played": 22,
+      "played": 23,
       "home": 1,
       "draw": 3,
       "away": 7,
@@ -56,16 +56,16 @@
     },
     {
       "player": "Steve",
-      "played": 22,
+      "played": 23,
       "home": 2,
       "draw": 0,
-      "away": 9,
+      "away": 10,
       "cs": 0,
       "bonus": 10
     },
     {
       "player": "Davie",
-      "played": 22,
+      "played": 23,
       "home": 8,
       "draw": 0,
       "away": 3,
@@ -74,7 +74,7 @@
     },
     {
       "player": "Rhys",
-      "played": 22,
+      "played": 23,
       "home": 5,
       "draw": 0,
       "away": 5,
@@ -83,9 +83,9 @@
     },
     {
       "player": "Stevie",
-      "played": 22,
+      "played": 23,
       "home": 7,
-      "draw": 0,
+      "draw": 1,
       "away": 2,
       "cs": 4,
       "bonus": 0
@@ -2219,7 +2219,7 @@
           "had": "A",
           "score": "3-0",
           "bonus": 0,
-          "pts": 0
+          "pts": 2
         },
         {
           "player": "Jamie",
@@ -2228,7 +2228,7 @@
           "had": "A",
           "score": "2-1",
           "bonus": 0,
-          "pts": 0
+          "pts": 2
         },
         {
           "player": "Roger",
@@ -2264,7 +2264,7 @@
           "had": "A",
           "score": "2-1",
           "bonus": 0,
-          "pts": 0
+          "pts": 2
         },
         {
           "player": "Stevie",
@@ -2273,7 +2273,7 @@
           "had": "D",
           "score": "1-1",
           "bonus": 0,
-          "pts": 0
+          "pts": 3
         }
       ]
     }
@@ -3120,5 +3120,5 @@
       "Stevie": 0
     }
   ],
-  "updated": "2026-12-12T16:55:14.655Z"
+  "updated": "2026-12-12T16:56:37.752Z"
 }
