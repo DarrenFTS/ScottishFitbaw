@@ -25,7 +25,7 @@
       "draw": 0,
       "away": 3,
       "cs": 5,
-      "bonus": 5
+      "bonus": 10
     },
     {
       "player": "Jamie",
@@ -52,7 +52,7 @@
       "draw": 3,
       "away": 8,
       "cs": 5,
-      "bonus": 0
+      "bonus": 5
     },
     {
       "player": "Steve",
@@ -61,7 +61,7 @@
       "draw": 0,
       "away": 12,
       "cs": 0,
-      "bonus": 10
+      "bonus": 15
     },
     {
       "player": "Davie",
@@ -79,7 +79,7 @@
       "draw": 0,
       "away": 5,
       "cs": 4,
-      "bonus": 5
+      "bonus": 10
     },
     {
       "player": "Stevie",
@@ -88,7 +88,7 @@
       "draw": 2,
       "away": 2,
       "cs": 5,
-      "bonus": 0
+      "bonus": 5
     }
   ],
   "weeks": [
@@ -3310,5 +3310,5 @@
       "Stevie": 0
     }
   ],
-  "updated": "2026-12-26T19:44:31.429Z"
+  "updated": "2026-12-26T19:50:50.450Z"
 }
