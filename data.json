@@ -2,16 +2,16 @@
   "league": [
     {
       "player": "Callum",
-      "played": 24,
+      "played": 25,
       "home": 4,
       "draw": 1,
-      "away": 9,
+      "away": 10,
       "cs": 3,
       "bonus": 0
     },
     {
       "player": "Darren",
-      "played": 24,
+      "played": 25,
       "home": 5,
       "draw": 1,
       "away": 7,
@@ -20,8 +20,8 @@
     },
     {
       "player": "Dean",
-      "played": 24,
-      "home": 16,
+      "played": 25,
+      "home": 17,
       "draw": 0,
       "away": 3,
       "cs": 5,
@@ -29,7 +29,7 @@
     },
     {
       "player": "Jamie",
-      "played": 24,
+      "played": 25,
       "home": 0,
       "draw": 0,
       "away": 9,
@@ -38,7 +38,7 @@
     },
     {
       "player": "Roger",
-      "played": 24,
+      "played": 25,
       "home": 0,
       "draw": 0,
       "away": 15,
@@ -47,7 +47,7 @@
     },
     {
       "player": "Scott",
-      "played": 24,
+      "played": 25,
       "home": 1,
       "draw": 3,
       "away": 8,
@@ -56,17 +56,17 @@
     },
     {
       "player": "Steve",
-      "played": 24,
+      "played": 25,
       "home": 2,
       "draw": 0,
-      "away": 11,
+      "away": 12,
       "cs": 0,
       "bonus": 10
     },
     {
       "player": "Davie",
-      "played": 24,
-      "home": 9,
+      "played": 25,
+      "home": 10,
       "draw": 0,
       "away": 3,
       "cs": 0,
@@ -74,7 +74,7 @@
     },
     {
       "player": "Rhys",
-      "played": 24,
+      "played": 25,
       "home": 5,
       "draw": 0,
       "away": 5,
@@ -83,7 +83,7 @@
     },
     {
       "player": "Stevie",
-      "played": 24,
+      "played": 25,
       "home": 7,
       "draw": 2,
       "away": 2,
@@ -2371,22 +2371,117 @@
           "pts": 8
         }
       ]
+    },
+    {
+      "week": 25,
+      "selections": [
+        {
+          "player": "Callum",
+          "selection": "Aberdeen A",
+          "team": "Aberdeen",
+          "had": "A",
+          "score": "2-1",
+          "bonus": 0,
+          "pts": 2
+        },
+        {
+          "player": "Darren",
+          "selection": "Celtic H",
+          "team": "Celtic",
+          "had": "H",
+          "score": "4-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Davie",
+          "selection": "Dunfermline H",
+          "team": "Dunfermline",
+          "had": "H",
+          "score": "2-1",
+          "bonus": 0,
+          "pts": 1
+        },
+        {
+          "player": "Dean",
+          "selection": "Partick Th H",
+          "team": "Partick Th",
+          "had": "H",
+          "score": "2-0",
+          "bonus": 0,
+          "pts": 1
+        },
+        {
+          "player": "Jamie",
+          "selection": "Draw",
+          "team": "Aberdeen",
+          "had": "D",
+          "score": "2-2",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Roger",
+          "selection": "Clyde A",
+          "team": "Clyde",
+          "had": "A",
+          "score": "3-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Rhys",
+          "selection": "Falkirk H",
+          "team": "Falkirk",
+          "had": "H",
+          "score": "2-0",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Scott",
+          "selection": "Draw",
+          "team": "Falkirk",
+          "had": "D",
+          "score": "1-1",
+          "bonus": 0,
+          "pts": 0
+        },
+        {
+          "player": "Steve",
+          "selection": "Rangers A",
+          "team": "Rangers",
+          "had": "A",
+          "score": "3-1",
+          "bonus": 0,
+          "pts": 2
+        },
+        {
+          "player": "Stevie",
+          "selection": "Draw",
+          "team": "Kelty",
+          "had": "D",
+          "score": "0-0",
+          "bonus": 0,
+          "pts": 0
+        }
+      ]
     }
   ],
   "teams": [
     {
       "team": "DRAW",
-      "total": 34,
+      "total": 37,
       "Callum": 6,
       "Darren": 5,
       "Davie": 6,
       "Dean": 0,
-      "Jamie": 1,
+      "Jamie": 2,
       "Roger": 0,
       "Rhys": 1,
-      "Scott": 6,
+      "Scott": 7,
       "Steve": 1,
-      "Stevie": 8
+      "Stevie": 9
     },
     {
       "team": "St. Johnstone",
@@ -2460,7 +2555,7 @@
     },
     {
       "team": "Rangers",
-      "total": 9,
+      "total": 10,
       "Callum": 0,
       "Darren": 0,
       "Davie": 0,
@@ -2469,16 +2564,16 @@
       "Roger": 1,
       "Rhys": 1,
       "Scott": 1,
-      "Steve": 2,
+      "Steve": 3,
       "Stevie": 3
     },
     {
       "team": "Partick Th",
-      "total": 9,
+      "total": 10,
       "Callum": 0,
       "Darren": 3,
       "Davie": 3,
-      "Dean": 0,
+      "Dean": 1,
       "Jamie": 1,
       "Roger": 1,
       "Rhys": 0,
@@ -2502,9 +2597,9 @@
     },
     {
       "team": "Celtic",
-      "total": 10,
+      "total": 11,
       "Callum": 1,
-      "Darren": 1,
+      "Darren": 2,
       "Davie": 1,
       "Dean": 4,
       "Jamie": 0,
@@ -2614,14 +2709,14 @@
     },
     {
       "team": "Falkirk",
-      "total": 4,
+      "total": 5,
       "Callum": 0,
       "Darren": 0,
       "Davie": 1,
       "Dean": 1,
       "Jamie": 1,
       "Roger": 0,
-      "Rhys": 0,
+      "Rhys": 1,
       "Scott": 0,
       "Steve": 1,
       "Stevie": 0
@@ -2642,8 +2737,8 @@
     },
     {
       "team": "Aberdeen",
-      "total": 4,
-      "Callum": 0,
+      "total": 5,
+      "Callum": 1,
       "Darren": 1,
       "Davie": 1,
       "Dean": 0,
@@ -2698,10 +2793,10 @@
     },
     {
       "team": "Dunfermline",
-      "total": 6,
+      "total": 7,
       "Callum": 0,
       "Darren": 1,
-      "Davie": 0,
+      "Davie": 1,
       "Dean": 1,
       "Jamie": 1,
       "Roger": 0,
@@ -2852,13 +2947,13 @@
     },
     {
       "team": "Clyde",
-      "total": 9,
+      "total": 10,
       "Callum": 1,
       "Darren": 2,
       "Davie": 0,
       "Dean": 1,
       "Jamie": 0,
-      "Roger": 2,
+      "Roger": 3,
       "Rhys": 1,
       "Scott": 0,
       "Steve": 1,
@@ -3215,5 +3310,5 @@
       "Stevie": 0
     }
   ],
-  "updated": "2026-12-21T16:55:59.741Z"
+  "updated": "2026-12-26T19:44:31.429Z"
 }
